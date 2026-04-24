@@ -1,16 +1,70 @@
-# React + Vite
+# AI Learning Path Genrator
+## 📌 Project Idea
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Students study many subjects but often don’t know:
 
-Currently, two official plugins are available:
+What they are weak in
+What to study next
+How to plan their learning
+## ✅ Our Solution
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+We built an AI-based system that:
 
-## React Compiler
+Takes a 15-minute test
+Finds weak topics
+Creates a personalized 30-day study plan
+## 🎯 Objective
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+To help students:
 
-## Expanding the ESLint configuration
+Identify their weak areas
+Save time in planning
+Study in a smart and structured way
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+⚙️ How It Works (4 Steps)
+1. Register
+
+Student enters basic details and selects a subject.
+
+2. Take Test
+
+A short 15-minute test checks the student’s knowledge.
+
+3. AI Analysis
+
+The AI analyzes answers and finds:
+
+Weak topics
+Strong areas
+Improvement zones
+4. Get Study Plan
+
+The system generates a 30-day personalized plan with:
+
+Daily goals
+Learning resources
+Practice questions
+
+## 🌟 Key Features
+
+- 🧠 Smart diagnostic test
+- 🤖 AI-based analysis
+- 📅 Personalized study plan
+- 💬 AI chatbot for doubts
+- 🎯 Focus on weak areas
+- 💡 Why This Project is Useful
+
+Students don’t waste time deciding what to study
+Learning becomes personalized
+Improves efficiency and performance
+Works like a personal AI tutor
+🛠️ Technology Used (Simple)
+React → for frontend (UI)
+CSS → for design
+AI API → for analysis & plan generation
+
+## 🚀 Future Improvements
+Progress tracking dashboard
+More subjects & difficulty levels
+Performance reports
+Gamification (badges, rewards)
